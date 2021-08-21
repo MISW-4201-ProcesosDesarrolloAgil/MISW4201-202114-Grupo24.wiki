@@ -9,4 +9,6 @@
 * Juan Camilo Daza
 * Carlos Andrés Echeverri
 
+[Canvas del equipo](https://miro.com/app/board/o9J_l1gXAoU=/)
+
 
