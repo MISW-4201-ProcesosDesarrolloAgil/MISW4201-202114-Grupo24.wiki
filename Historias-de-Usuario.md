@@ -10,10 +10,10 @@
 | HU006 |  | |  |
 | HU007 | |  |    |
 | HU008 | Compartir Canciones | Como usuario interesado quiero poder compartir canciones a personas registradas en el aplicativo para compartir la información y gustos personales entre los coleccionistas y melómanos. |     |
-| HU009 | Editar viajero | Como usuario interesado quiero editar viajeros por medio de un botón en la lista de viajeros para poder ajustar la información relacionada con este. |    |
-| HU010 | Borrar viajero | Como usuario interesado quiero borrar viajeros si no tienen relación con algún gasto o actividad por medio de un botón en la lista de viajeros para mantener en la aplicación solamente a los viajeros que están siendo utilizados. |    |
-| HU011 | Generar reporte gastos | Como usuario interesado quiero poder generar un reporte de gastos para poder ver todos los gastos que ha tenido cada usuario en una actividad. |   |
-| HU012 | Generar reporte de compensación  | Como usuario interesado quiero poder generar un reporte de compensación para realizar una retribución entre los viajeros que aportaron más dinero en los gastos de una actividad. |     |
-| HU013 | Ver gastos de actividad  | Como usuario interesado quiero poder ver los gastos de una actividad en particular para poder visualizar el total de gastos por usuario sobre una actividad. |    |
+| HU009 | Listar Álbum Compartido | Como usuario interesado quiero visualizar una lista de álbumes compartidos entre usuarios registrados para poder visualizar de forma más fácil y rápida los álbumes que ha compartido y las de los demás usuarios. |    |
+| HU010 | Listar Amigos | Como usuario interesado quiero poder enlistar los usuarios registrados cercanos en un grupo de "amigos" para poder visualizar de forma más fácil y rápida los usuarios con los que compartimos gustos en común. |    |
+| HU011 | Listar Mensajes | Como usuario interesado quiero ver mi lista de mensajes recibidos y enviados sobre álbumes y canciones para poder tener visualizado en una lista de manera más fácil y ordenada en donde he generado hilos de conversación con personas registradas sobre opiniones de los mismos o curiosidades.  |   |
+| HU012 | Ver Mensajes  | Como usuario interesado quiero poder visualizar los mensajes para realizar seguimiento de mis hilos de conversación con otros usuarios registrados. |     |
+| HU013 | Visualizar el Número de Comentarios Sin Leer  | Como usuario interesado quiero poder ver el número de mensajes sin ser leídos para poder saber cuantos mensajes debo responder. |    |
 | HU014 | Crear gastos de actividad  | Como usuario interesado quiero poder crear los gastos de una actividad en particular para poder agregar costos asociados a una actividad. |    |
-| HU015 | Editar gastos de actividad  | Como usuario interesado quiero poder editar los gastos de una actividad en particular para poder corregir los conceptos o valores de los gastos. |    |
+| HU015 | |  |    |
