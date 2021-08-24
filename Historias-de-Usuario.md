@@ -15,5 +15,5 @@
 | HU011 | Listar Mensajes | Como usuario interesado quiero ver mi lista de mensajes recibidos y enviados sobre álbumes y canciones para poder tener visualizado en una lista de manera más fácil y ordenada en donde he generado hilos de conversación con personas registradas sobre opiniones de los mismos o curiosidades.  |   |
 | HU012 | Ver Mensajes  | Como usuario interesado quiero poder visualizar los mensajes para realizar seguimiento de mis hilos de conversación con otros usuarios registrados. |     |
 | HU013 | Visualizar el Número de Comentarios Sin Leer  | Como usuario interesado quiero poder ver el número de mensajes sin ser leídos para poder saber cuantos mensajes debo responder. |    |
-| HU014 | Crear gastos de actividad  | Como usuario interesado quiero poder crear los gastos de una actividad en particular para poder agregar costos asociados a una actividad. |    |
+| HU014 | Crear Comentario Canción  | Como usuario interesado quiero poder realizar un comentario sobre alguna canción para generar algún tipo de opinión, comentar alguna curiosidad o dar algún tema relevante sobre las mismas. |    |
 | HU015 | |  |    |
