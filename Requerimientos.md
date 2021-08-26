@@ -1,1 +1,4 @@
-![](https://cdn.pixabay.com/photo/2017/06/20/08/12/maintenance-2422173_960_720.png)
+## Product Backlog
+Contiene la lista priorizada de las funcionalidades del producto
+
+[Proyecto en Jira](https://procesos-agiles-test.atlassian.net/jira/software/projects/IONIC24/boards/18)
