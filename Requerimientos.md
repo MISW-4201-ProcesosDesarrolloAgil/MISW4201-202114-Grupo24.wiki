@@ -19,3 +19,11 @@ La estimación de las historias de usuario del release uno se realizó usando pl
 
 [Evidencia](https://docs.google.com/document/d/1rWfVP3ii_6QB-ajO3DtJ_XXhawCGYYEJ/edit?usp=sharing&ouid=107106846799471057866&rtpof=true&sd=true)
 
+## Definición de terminado (Definition of Done - DoD)
+* Código fuente de la historia de usuario se ha completado y se encuentra en el repositorio Git y debidamente documentado.
+* Se han desarrollado las pruebas unitarias para la historia de usuario y se encuentran en el repositorio Git y debidamente documentadas. Las pruebas se ejecutan sin errores.
+* Se cuenta con los script de integración continua para el desarrollo del producto.
+* La historia de usuario se ha desplegado en el ambiente de pruebas.
+* Se han realizado pruebas funcionales del la historia de usuario y han sido satisfactorias.
+* Se ha actualizado la documentación del producto 
+
