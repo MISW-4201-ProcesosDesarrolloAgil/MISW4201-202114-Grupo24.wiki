@@ -6,7 +6,7 @@ Contiene la lista priorizada de las funcionalidades del producto
 ## Estimación Historia de Usuario Base
 Contiene la estimación de la historia de usuario base y el cálculo de la velocidad del equipo
 
-[Formato](https://docs.google.com/spreadsheets/d/1cJpr79nQoJ560mM1MUs6LsHkb0AVlwNB/edit?usp=sharing&ouid=107106846799471057866&rtpof=true&sd=true)
+[Estimación](https://docs.google.com/spreadsheets/d/1cJpr79nQoJ560mM1MUs6LsHkb0AVlwNB/edit?usp=sharing&ouid=107106846799471057866&rtpof=true&sd=true)
 
 ## Evidencia Estimación Backlog
 La estimación de las historias de usuario del release uno se realizó usando planning poker con las cartas por talla. Los valores para cada talla fueron los siguientes:
