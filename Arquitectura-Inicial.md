@@ -7,3 +7,6 @@
 >[Diagrama de flujo de interfaces gráficas de usuario](https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo24/wiki/Diagrama-de-Flujo-de-Interfaces-Graficas)
 
 >[Diagrama de Clases](https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo24/wiki/Diagrama-de-Clases)
+
+## Volver
+>[Arquitectura del Sistema](https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo24/wiki/Arquitectura-del-Sistema)
