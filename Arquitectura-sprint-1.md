@@ -7,7 +7,7 @@
 > [Modelo de Componentes](https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo24/wiki/Modelo-de-Componentes)
 
 ## Vista de Información
-> [Modelo de Clases]()
+> [Modelo de Clases](https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo24/wiki/Modelo-de-Clases)
 
 ## Vista de Despliegue
 > [Modelo de Despliegue]()
