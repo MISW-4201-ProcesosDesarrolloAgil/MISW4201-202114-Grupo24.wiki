@@ -1,12 +1,11 @@
-## Diagrama de tecnología
+![ds13.png](https://i.postimg.cc/fbWpT9XF/ds13.png)
 
-![d1.png](https://i.postimg.cc/DZGjpwFB/d1.png)
+Vista de Despliegue
+>Diagrama de tecnología
 
-## Diagrama de flujo de interfaces gráficas de usuario
+Vista de Información
+>Diagrama de flujo de interfaces gráficas de usuario
+>Diagrama de modelo de contexto
 
-![d2.png](https://i.postimg.cc/gk2yn25Q/d2.png)
 
-## Diagrama de modelo de contexto
-
-![d3.png](https://i.postimg.cc/sX0jmKjp/d3.png)
 
