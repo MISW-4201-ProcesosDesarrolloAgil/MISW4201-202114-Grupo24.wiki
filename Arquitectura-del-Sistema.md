@@ -1,11 +1,11 @@
-![ds13.png](https://i.postimg.cc/fbWpT9XF/ds13.png)
 
-Vista de Despliegue
->Diagrama de tecnología
+>[Arquitectura Inicial]()
 
-Vista de Información
->Diagrama de flujo de interfaces gráficas de usuario
->Diagrama de modelo de contexto
+>Arquitectura Sprint 1
+
+>Arquitectura Sprint 2
+
+>Arquitectura Sprint 3
 
 
 
