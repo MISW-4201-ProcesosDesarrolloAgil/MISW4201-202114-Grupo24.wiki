@@ -1,15 +1,15 @@
 ![ds13.png](https://i.postimg.cc/fbWpT9XF/ds13.png)
 
-Vista de Contexto
+## Vista de Contexto
 > [Modelo de Contexto]()
 
-Vista Funcional
+## Vista Funcional
 > [Modelo de Componentes]()
 
-Vista de Información
+## Vista de Información
 > [Modelo de Clases]()
 
-Vista de Despliegue
+## Vista de Despliegue
 > [Modelo de Despliegue]()
 
 
