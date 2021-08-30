@@ -8,5 +8,5 @@
 
 >[Diagrama de Clases](https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo24/wiki/Diagrama-de-Clases)
 
-## Volver
+## Regresar
 >[Arquitectura del Sistema](https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo24/wiki/Arquitectura-del-Sistema)
