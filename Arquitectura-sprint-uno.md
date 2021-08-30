@@ -1,6 +1,18 @@
-# Vista de Contexto
 
-## Modelo de Contexto
+Vista de Contexto
+> ![Modelo de Contexto]()
 
-[![Slide1.jpg](https://i.postimg.cc/2SGS3nbN/Slide1.jpg)](https://postimg.cc/21qDKb70)
+Vista Funcional
+> Modelo de Componentes
+
+Vista de Información
+> Modelo de Clases
+
+Vista de Despliegue
+> Modelo de Despliegue
+
+
+
+
+
 
