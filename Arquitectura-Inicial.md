@@ -6,4 +6,4 @@ Vista de Despliegue
 Vista de Información
 >[Diagrama de flujo de interfaces gráficas de usuario](https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo24/wiki/Diagrama-de-Flujo-de-Interfaces-Graficas)
 
->Diagrama de modelo de contexto
+>[Diagrama de Clases](https://github.com/MISW-4102-ProcesosDeDesarrolloAgil/MISW4201-202114-Grupo24/wiki/Diagrama-de-Clases)
