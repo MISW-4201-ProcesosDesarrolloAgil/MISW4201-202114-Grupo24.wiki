@@ -1,0 +1,1 @@
+[![Slide3.jpg](https://i.postimg.cc/C5QZQk0q/Slide3.jpg)](https://postimg.cc/hQVPJJfD)
