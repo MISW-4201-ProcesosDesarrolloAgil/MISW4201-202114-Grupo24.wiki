@@ -74,7 +74,7 @@ Si todo va OK tenemos ya los cambios subidos a la rama principal.
 | La Creación de ramas features | Equipo de Desarrollo | Se realizara una nueva feature   | Desde local   |
 | La aprobación Pull Request | Equipo de Desarrollo | Cuando este el Done   | Repositorio por medio de GitActions |
 | Clonación Ramas | Equipo de Desarrollo | Cuando se va a realizar una nueva feature   | Desde equipo Local   |
-| Integraciones de Ramas | Equipo de Desarrollo |   | Desde una pull request   |
+| Integraciones de Ramas | Equipo de Desarrollo | Se realice una modificación sobre alguna feature o requisito  | Desde una pull request   |
 | Modificación de Ramas features | Equipo de Desarrollo | Se realice una modificación sobre alguna feature o requisito  | Desde Local   |
 | Eliminación de Ramas features | Equipo de Desarrollo | Cuando se da el DoD del requisito  | Desde equipo Local  |
 | Cobertura de pruebas unitarias | Equipo de Desarrollo | Cuando se realiza un desarrollo de un feature nuevo  | desde Local  |
