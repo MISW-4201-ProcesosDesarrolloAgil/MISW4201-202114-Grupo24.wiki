@@ -71,14 +71,14 @@ Si todo va OK tenemos ya los cambios subidos a la rama principal.
   
 |Acción   |Quién   |Cuando   |Donde   |
 |---|---|---|---|
-| La Creación de ramas features | Equipo de Desarrollo |<< CuÃ¡ndo >>   |<< DÃ³nde >>   |
-| La aprobación Pull Request | Equipo de Desarrollo |<< CuÃ¡ndo >>   |<< DÃ³nde >>   |
-| Clonación Ramas | Equipo de Desarrollo |<< CuÃ¡ndo >>   |<< DÃ³nde >>   |
-| Integraciones de Ramas | Equipo de Desarrollo |<< CuÃ¡ndo >>   |<< DÃ³nde >>   |
-| Modificación de Ramas features | Equipo de Desarrollo |<< CuÃ¡ndo >>   |<< DÃ³nde >>   |
-| Eliminación de Ramas features | Equipo de Desarrollo |<< CuÃ¡ndo >>   |<< DÃ³nde >>   |
-| Cobertura de pruebas unitarias | Equipo de Desarrollo |<< CuÃ¡ndo >>   |<< DÃ³nde >>   |
-| Cobertura de pruebas funcionales automatizada | Equipo de Desarrollo |<< CuÃ¡ndo >>   |<< DÃ³nde >>   |
+| La Creación de ramas features | Equipo de Desarrollo | Se realizara una nueva feature   | Desde local   |
+| La aprobación Pull Request | Equipo de Desarrollo | Cuando este el Done   | Repositorio por medio de GitActions |
+| Clonación Ramas | Equipo de Desarrollo | Cuando se va a realizar una nueva feature   | Desde equipo Local   |
+| Integraciones de Ramas | Equipo de Desarrollo |   | Desde una pull request   |
+| Modificación de Ramas features | Equipo de Desarrollo | Se realice una modificación sobre alguna feature o requisito  | Desde Local   |
+| Eliminación de Ramas features | Equipo de Desarrollo | Cuando se da el DoD del requisito  | Desde equipo Local  |
+| Cobertura de pruebas unitarias | Equipo de Desarrollo | Cuando se realiza un desarrollo de un feature nuevo  | desde Local  |
+| Cobertura de pruebas funcionales automatizada | Equipo de Desarrollo | Se realiza el desarrollo de una nueva feature  | Desde GitActions  |
 
 
 
