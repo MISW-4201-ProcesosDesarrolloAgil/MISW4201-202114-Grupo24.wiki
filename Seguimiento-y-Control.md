@@ -9,7 +9,7 @@
 
 > [Daily Meeting Four](https://uniandes-my.sharepoint.com/:v:/g/personal/w_sanchezp_uniandes_edu_co/Ef87Bio24SBMhw5xbTCRLlcBsE5VX8vBxV9zx-9WmWUyZQ)
 
-> Sprint Review
+> [Sprint Review](https://web.microsoftstream.com/video/3352b55b-e670-4a42-b771-19b203501a25)
 
 > Sprint Retrospective
 
