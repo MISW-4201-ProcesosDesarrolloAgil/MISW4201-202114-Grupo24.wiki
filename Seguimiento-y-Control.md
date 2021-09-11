@@ -5,6 +5,10 @@
 
 > [Daily Meeting Two](https://uniandes-my.sharepoint.com/:v:/r/personal/w_sanchezp_uniandes_edu_co/Documents/Grabaciones/Daily-20210905_090801-Meeting%20Recording.mp4?csf=1&web=1&e=lVVQ1u)
 
+> [Daily Meeting Three](https://uniandes-my.sharepoint.com/:v:/g/personal/w_sanchezp_uniandes_edu_co/EXhxi0PlgEBJj_n-Hnpz8wkBae0GL4WQcZfAqXEvFk6i4A)
+
+> [Daily Meeting Four](https://uniandes-my.sharepoint.com/:v:/g/personal/w_sanchezp_uniandes_edu_co/Ef87Bio24SBMhw5xbTCRLlcBsE5VX8vBxV9zx-9WmWUyZQ)
+
 > Sprint Review
 
 > Sprint Retrospective
