@@ -11,12 +11,4 @@
 
 > [Sprint Review](https://web.microsoftstream.com/video/3352b55b-e670-4a42-b771-19b203501a25)
 
-> Sprint Retrospective
-
-> Burndown
-
-> Canvas
-
-> Informes de Control
-
-> Gestión de Cambios
+> [Sprint Retrospective](https://miro.com/app/board/o9J_lx96x5M=/)
