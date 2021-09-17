@@ -12,3 +12,6 @@
 > [Sprint Review](https://web.microsoftstream.com/video/3352b55b-e670-4a42-b771-19b203501a25)
 
 > [Sprint Retrospective](https://miro.com/app/board/o9J_lx96x5M=/)
+
+## Sprint 2
+> [Daily Meeting One](https://uniandes-my.sharepoint.com/:v:/g/personal/ca_echeverrid_uniandes_edu_co/Ed59GO6mcEROpiYbrCtNEucBa052ct4fiGOMY4XSqmfdTg)
