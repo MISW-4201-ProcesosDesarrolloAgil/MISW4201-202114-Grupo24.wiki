@@ -16,4 +16,6 @@
 ## Sprint 2
 > [Daily Meeting One](https://uniandes-my.sharepoint.com/:v:/g/personal/ca_echeverrid_uniandes_edu_co/Ed59GO6mcEROpiYbrCtNEucBa052ct4fiGOMY4XSqmfdTg)
 
-> [Daily Meeting two](front-end/tutorial-canciones/src/app/cancion/cancion-list/cancion-list.component.spec.ts)
+> [Daily Meeting Two](front-end/tutorial-canciones/src/app/cancion/cancion-list/cancion-list.component.spec.ts)
+
+> [Daily Meeting Three](https://uniandes-my.sharepoint.com/:v:/g/personal/ca_echeverrid_uniandes_edu_co/EYqcbr6UqdtEovEHTIIiSa4B5VKOhWNz9rJpxzOfB40o6A)
