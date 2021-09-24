@@ -21,3 +21,5 @@
 > [Daily Meeting Three](https://uniandes-my.sharepoint.com/:v:/g/personal/ca_echeverrid_uniandes_edu_co/EYqcbr6UqdtEovEHTIIiSa4B5VKOhWNz9rJpxzOfB40o6A)
 
 > [Daily Meeting Four](https://uniandes-my.sharepoint.com/:v:/g/personal/ca_echeverrid_uniandes_edu_co/EdWqdIrJBsVBgcfq6F39lc0BIC_X9FI3zD_xasB203H27A)
+
+> [Bad Smells](https://uniandes-my.sharepoint.com/:p:/r/personal/w_sanchezp_uniandes_edu_co/Documents/Bad%20Smeslls%20Grupo%2024.pptx?d=wa8194350af5a4a4aa8385e31caa2340c&csf=1&web=1&e=CqRt86)
